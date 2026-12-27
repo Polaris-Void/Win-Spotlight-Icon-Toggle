@@ -2,46 +2,66 @@
 
 English | [فارسی](README.FA.md)
 
+# Win-Spotlight-Icon-Toggle
+
+**Hide or show the “Learn about this picture” Spotlight icon on the desktop.**
+
+Windows Spotlight puts a “Learn about this picture” icon on the desktop that cannot be removed from the usual icon settings. These two tiny registry files flip the one per-user value that controls it — hide it, or bring it back — with no scripts and no administrator rights.
+
+[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#safety)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#requirements)
+[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#safety)
+[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
+[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
+
 </div>
 
-# Hide or Show "Learn about this picture" Desktop Icon
-
-Windows Spotlight automatically delivers high-quality daily wallpapers to your desktop. However, modern Windows 10 and Windows 11 updates force an unmovable **"Learn about this picture"** icon directly onto the desktop.
-
-This repository provides simple, one-click Windows Registry (`.reg`) files to remove or restore this icon while keeping dynamic Windows Spotlight wallpapers fully functioning.
-
 ---
 
-## 📁 Repository Contents
+## Features
 
-| File | Registry Value | Action |
-| :--- | :--- | :--- |
-| **`Hide Learn about this picture.reg`** | `dword:00000001` | Hides the icon from the desktop. |
-| **`Show Learn about this picture.reg`** | `dword:00000000` | Restores the icon to default visibility. |
+- **Hide Learn about this picture.reg** — sets the Spotlight desktop-icon GUID `{2cc5ca98-6485-489a-920e-b3e88a6ccce3}` to `1` (hidden) under `HKCU\...\Explorer\HideDesktopIcons\NewStartPanel`
+- **Show Learn about this picture.reg** — sets the same value to `0` (shown), the Windows default
+- **Per-user only** — HKCU, so no administrator rights and other accounts are unaffected
+- Plain-text `.reg` files you can read before applying
 
----
+## Requirements
 
-## ✨ Features
+Windows 10/11 with Spotlight desktop background. Standard user — no elevation needed.
 
-- **🖼️ Keeps Spotlight Wallpapers Active:** Only the unnecessary desktop shortcut icon is hidden; your daily rotating wallpapers remain completely untouched.
-- **⚡ Instant & Native:** Uses native Windows Registry settings (`HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel`).
-- **🚫 Zero Background Processes:** No third-party software, utilities, or background scripts required.
-- **🔄 Fully Reversible:** Easily restore the icon at any time using the companion `.reg` file.
-- **👤 Per-User Scope:** Targets `HKEY_CURRENT_USER`, meaning it doesn't modify system-wide files or break system integrity.
+## Usage
 
----
+1. Open the `Win-Spotlight-Icon-Toggle` folder.
+2. Double-click **`Hide Learn about this picture.reg`** and confirm the Registry Editor prompts.
+3. If the icon lingers, right-click the desktop → Refresh, or sign out and back in.
+4. To bring it back, double-click **`Show Learn about this picture.reg`** and confirm.
 
-## 🚀 How to Use
+## What it changes
 
-1. Clone or download this repository.
-2. Choose your desired action:
-   - To **hide** the icon: Double-click **`Hide Learn about this picture.reg`**.
-   - To **show** the icon: Double-click **`Show Learn about this picture.reg`**.
-3. Click **Yes** when prompted by the Windows Registry Editor confirmation dialog.
-4. Right-click on an empty spot on your desktop and select **Refresh** (or press **F5**) to apply the changes immediately.
+<table width="100%">
+<thead><tr><th align="left">Change</th><th align="left">Where</th><th align="left">Undo</th></tr></thead>
+<tbody>
+<tr><td align="left">Spotlight icon GUID set to 1 (hide) or 0 (show)</td><td align="left">HKCU `...\Explorer\HideDesktopIcons\NewStartPanel`</td><td align="left">Run the opposite `.reg` file</td></tr>
+</tbody></table>
 
----
 
-## 💻 System Requirements
+## Safety
 
-- **OS:** Windows 10 or Windows 11 (with Windows Spotlight enabled).
+- This only toggles the desktop icon — Spotlight wallpaper rotation itself keeps working.
+- If you use a static wallpaper instead of Spotlight, the icon does not appear either way and the files have no visible effect.
+- The `.reg` files are UTF-16 plain text; open them in Notepad to verify the single value before merging.
+
+## FAQ
+
+**Do I need administrator rights?**
+No — the value lives in your own user hive (HKCU).
+
+**The icon is still there after hiding — why?**
+Explorer sometimes needs a desktop Refresh or a sign-out/in to notice. A Windows feature update may also reset the value; re-apply Hide.
+
+**Does this disable Spotlight entirely?**
+No. Only the “Learn about this picture” desktop icon is hidden; the rotating Spotlight background stays.
+
+## License
+
+Released under the [Apache License 2.0](LICENSE). See [SECURITY.md](SECURITY.md) for the security policy and disclaimer.
