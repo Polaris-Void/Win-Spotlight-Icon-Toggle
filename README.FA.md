@@ -22,11 +22,13 @@
 
 ---
 
+**دانلود (V6):** [صفحهٔ ریلیز](https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases/tag/V6) · [Hide.Learn.about.this.picture.reg](https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases/download/V6/Hide.Learn.about.this.picture.reg) · [Show.Learn.about.this.picture.reg](https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases/download/V6/Show.Learn.about.this.picture.reg) · [Win-Spotlight-Icon-Toggle.zip](https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases/download/V6/Win-Spotlight-Icon-Toggle.zip)
+
 <a name="features-fa"></a>
 ## ویژگی‌ها
 
 - **Hide Learn about this picture.reg** — GUID آیکن دسکتاپ اسپات‌لایت `{2cc5ca98-6485-489a-920e-b3e88a6ccce3}` را در `HKCU\...\Explorer\HideDesktopIcons\NewStartPanel` برابر `1` (پنهان) می‌کند
-- **Show Learn about this picture.reg** — همان مقدار را `0` (آشکار) می‌کند، پیش‌فرض ویندوز
+- **Show Learn about this picture.reg** — همان مقدار را `0` (آشکار) می‌کند — از نظر عملکرد همان پیش‌فرض ویندوز است، هرچند ویندوز خام اصلاً چنین مقداری ندارد
 - **فقط برای همین کاربر** — HKCU، پس نه دسترسی مدیر لازم است نه حساب‌های دیگر اثر می‌گیرند
 - فایل‌های متنی سادهٔ `.reg` که قبل از اعمال می‌توانید بخوانیدشان
 
@@ -56,6 +58,7 @@
 
 - این فقط آیکن دسکتاپ را جابه‌جا می‌کند — چرخش والپیپر اسپات‌لایت همچنان کار می‌کند.
 - اگر به‌جای اسپات‌لایت والپیپر ثابت دارید، آیکن در هر حال ظاهر نمی‌شود و فایل‌ها اثر دیدنی ندارند.
+- فایل Show به‌جای حذف مقدار، `0` صریح می‌نویسد؛ نتیجهٔ دیدنی همان پیش‌فرض خام است.
 - فایل‌های `.reg` متن سادهٔ UTF-16 هستند؛ قبل از ادغام در Notepad بازشان کنید و همان یک مقدار را ببینید.
 
 ## سوالات متداول

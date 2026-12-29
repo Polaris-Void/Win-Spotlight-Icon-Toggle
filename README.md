@@ -18,10 +18,12 @@ Windows Spotlight puts a “Learn about this picture” icon on the desktop that
 
 ---
 
+**Download (V6):** [release page](https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases/tag/V6) · [Hide.Learn.about.this.picture.reg](https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases/download/V6/Hide.Learn.about.this.picture.reg) · [Show.Learn.about.this.picture.reg](https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases/download/V6/Show.Learn.about.this.picture.reg) · [Win-Spotlight-Icon-Toggle.zip](https://github.com/Polaris-Void/Win-Spotlight-Icon-Toggle/releases/download/V6/Win-Spotlight-Icon-Toggle.zip)
+
 ## Features
 
 - **Hide Learn about this picture.reg** — sets the Spotlight desktop-icon GUID `{2cc5ca98-6485-489a-920e-b3e88a6ccce3}` to `1` (hidden) under `HKCU\...\Explorer\HideDesktopIcons\NewStartPanel`
-- **Show Learn about this picture.reg** — sets the same value to `0` (shown), the Windows default
+- **Show Learn about this picture.reg** — sets the same value to `0` (shown) — functionally the Windows default, though stock Windows simply has no such value
 - **Per-user only** — HKCU, so no administrator rights and other accounts are unaffected
 - Plain-text `.reg` files you can read before applying
 
@@ -49,6 +51,7 @@ Windows 10/11 with Spotlight desktop background. Standard user — no elevation 
 
 - This only toggles the desktop icon — Spotlight wallpaper rotation itself keeps working.
 - If you use a static wallpaper instead of Spotlight, the icon does not appear either way and the files have no visible effect.
+- Show writes an explicit `0` rather than deleting the value; the visible result is the same as the stock default.
 - The `.reg` files are UTF-16 plain text; open them in Notepad to verify the single value before merging.
 
 ## FAQ
