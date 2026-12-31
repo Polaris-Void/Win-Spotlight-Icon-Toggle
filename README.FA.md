@@ -16,7 +16,7 @@
 [![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#requirements-fa)
 [![بدون داده‌برداری](https://img.shields.io/badge/telemetry-none-0b7d72)](#safety-fa)
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features-fa)
-[![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
+[![مجوز آپاچی 2](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
 
 </div>
 
@@ -35,7 +35,7 @@
 <a name="requirements-fa"></a>
 ## نیازمندی‌ها
 
-ویندوز ۱۰/۱۱ با پس‌زمینهٔ دسکتاپ اسپات‌لایت. کاربر استاندارد — ارتقا لازم نیست.
+ویندوز 10/11 با پس‌زمینهٔ دسکتاپ اسپات‌لایت. کاربر استاندارد — ارتقا لازم نیست.
 
 ## استفاده
 
@@ -49,7 +49,7 @@
 <table dir="rtl" width="100%">
 <thead><tr><th align="right">تغییر</th><th align="right">کجا</th><th align="right">بازگردانی</th></tr></thead>
 <tbody>
-<tr><td align="right">GUID آیکن اسپات‌لایت ۱ (پنهان) یا ۰ (آشکار) می‌شود</td><td align="right">HKCU در `...\Explorer\HideDesktopIcons\NewStartPanel`</td><td align="right">اجرای فایل `.reg` مخالف</td></tr>
+<tr><td align="right">GUID آیکن اسپات‌لایت 1 (پنهان) یا 0 (آشکار) می‌شود</td><td align="right">HKCU در `...\Explorer\HideDesktopIcons\NewStartPanel`</td><td align="right">اجرای فایل `.reg` مخالف</td></tr>
 </tbody></table>
 
 
@@ -75,4 +75,4 @@
 <a name="license-fa"></a>
 ## مجوز
 
-تحت [مجوز آپاچی ۲٫۰](LICENSE) منتشر شده است. برای سیاست امنیتی و سلب مسئولیت [SECURITY.md](SECURITY.md) را ببینید.
+تحت [مجوز آپاچی 2.0](LICENSE) منتشر شده است. برای سیاست امنیتی و سلب مسئولیت [SECURITY.md](SECURITY.md) را ببینید.
